@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー — スマホのじかん</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/puffy.png" alt="Puffy">
+        スマホのじかん
+      </a>
+      <button class="nav-toggle" aria-label="メニュー">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="privacy.html" class="active">プライバシーポリシー</a></li>
+        <li><a href="terms.html">利用規約</a></li>
+        <li><a href="support.html">サポート</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- プライバシーポリシー本文 -->
+  <main class="legal">
+    <h1>プライバシーポリシー</h1>
+    <p class="last-updated">最終更新日: 2026年3月17日</p>
+
+    <p>「スマホのじかん」（以下「本アプリ」）は、ユーザーのプライバシーを最優先に考えて設計されています。本プライバシーポリシーでは、本アプリにおける情報の取り扱いについて説明します。</p>
+
+    <h2>1. 収集する情報</h2>
+    <p>本アプリは、ユーザーの個人情報を収集・送信しません。すべてのデータはお使いのデバイス内にのみ保存されます。</p>
+
+    <h3>1.1 スクリーンタイムデータ</h3>
+    <p>本アプリは、AppleのScreen Time API（FamilyControlsフレームワーク）を使用して、アプリの利用時間を管理します。このフレームワークはプライバシーを保護する設計となっており、以下の特徴があります。</p>
+    <ul>
+      <li>アプリは匿名化されたトークンのみを取得し、具体的なアプリ名やデータにはアクセスできません</li>
+      <li>利用時間データはAppleのフレームワーク内で処理され、本アプリに直接開示されません</li>
+      <li>ブロック対象の選択情報はデバイス内にのみ保存されます</li>
+    </ul>
+
+    <h3>1.2 アプリ内データ</h3>
+    <p>以下のデータはデバイス内にローカル保存されます。外部サーバーへの送信は一切行いません。</p>
+    <ul>
+      <li>ブロック設定（タイマー・スケジュール・プリセット）</li>
+      <li>集中記録・ブロックログ・ゴール達成データ</li>
+      <li>オンボーディング時の選択内容（目標設定等）</li>
+      <li>アプリの設定・環境設定</li>
+    </ul>
+
+    <h2>2. データの保存方法</h2>
+    <p>本アプリのデータは以下の方法でデバイス内に保存されます。</p>
+    <ul>
+      <li><strong>SwiftData:</strong> アプリの主要データ（プリセット、実績等）の永続化</li>
+      <li><strong>UserDefaults / App Group:</strong> 設定値およびアプリ拡張機能（ウィジェット等）との連携データ</li>
+    </ul>
+    <p>App Group（group.com.screentime.limiter）は、メインアプリとウィジェット等の拡張機能間でデータを共有するためにのみ使用され、外部への通信には使用されません。</p>
+
+    <h2>3. 第三者への提供</h2>
+    <p>本アプリはユーザーのデータを第三者に提供・販売・共有しません。</p>
+    <ul>
+      <li>広告SDKは使用していません</li>
+      <li>アナリティクス・トラッキングツールは使用していません</li>
+      <li>クラッシュレポートサービスは使用していません</li>
+    </ul>
+
+    <h2>4. サブスクリプション決済</h2>
+    <p>本アプリのPremium機能の決済は、Apple StoreKit を通じて処理されます。クレジットカード情報などの決済データはAppleが管理し、本アプリはこれらの情報にアクセスできません。</p>
+    <p>Appleのプライバシーポリシーについては、<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple プライバシーポリシー</a>をご確認ください。</p>
+
+    <h2>5. お子様のプライバシー</h2>
+    <p>本アプリは、スクリーンタイム管理を目的として設計されています。13歳未満のお子様が使用する場合は、保護者の監督のもとでご利用ください。本アプリは意図的にお子様の個人情報を収集することはありません。</p>
+
+    <h2>6. データの削除</h2>
+    <p>本アプリのすべてのデータはデバイス内にのみ保存されているため、アプリを削除するとすべてのデータが完全に消去されます。サーバー側にデータが残ることはありません。</p>
+
+    <h2>7. ポリシーの変更</h2>
+    <p>本プライバシーポリシーは、必要に応じて変更されることがあります。重要な変更がある場合は、アプリ内でお知らせします。</p>
+
+    <h2>8. お問い合わせ</h2>
+    <p>プライバシーに関するご質問やご懸念がございましたら、以下までお問い合わせください。</p>
+    <div class="legal-card">
+      <p><strong>アプリ名:</strong> スマホのじかん</p>
+      <p><strong>メール:</strong> <a href="mailto:support@example.com">support@example.com</a></p>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <ul class="footer-links">
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+      <li><a href="terms.html">利用規約</a></li>
+      <li><a href="support.html">サポート</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 スマホのじかん. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
